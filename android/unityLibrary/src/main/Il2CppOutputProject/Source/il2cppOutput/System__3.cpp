@@ -3131,7 +3131,7 @@ IL_00de:
 				Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* L_10 = __this->___stream;
 				NullCheck(((FileStream_t07C7222EE10B75F352B89B76E60820160FF10AD8*)CastclassClass((RuntimeObject*)L_10, FileStream_t07C7222EE10B75F352B89B76E60820160FF10AD8_il2cpp_TypeInfo_var)));
 				SafeFileHandle_t033FA6AAAC65F4BB25F4CBA9A242A58C95CD406E* L_11;
-				L_11 = VirtualFuncInvoker0< SafeFileHandle_t033FA6AAAC65F4BB25F4CBA9A242A58C95CD406E* >::Invoke(27, ((FileStream_t07C7222EE10B75F352B89B76E60820160FF10AD8*)CastclassClass((RuntimeObject*)L_10, FileStream_t07C7222EE10B75F352B89B76E60820160FF10AD8_il2cpp_TypeInfo_var)));
+				L_11 = VirtualFuncInvoker0< SafeFileHandle_t033FA6AAAC65F4BB25F4CBA9A242A58C95CD406E* >::Invoke(34, ((FileStream_t07C7222EE10B75F352B89B76E60820160FF10AD8*)CastclassClass((RuntimeObject*)L_10, FileStream_t07C7222EE10B75F352B89B76E60820160FF10AD8_il2cpp_TypeInfo_var)));
 				V_2 = L_11;
 				goto IL_0076_1;
 			}
@@ -3182,7 +3182,7 @@ IL_0083_1:
 			{
 				Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* L_20 = __this->___stream;
 				NullCheck(L_20);
-				VirtualActionInvoker0::Invoke(13, L_20);
+				VirtualActionInvoker0::Invoke(14, L_20);
 			}
 
 IL_008e_1:
@@ -3788,7 +3788,7 @@ IL_0032:
 	{
 		StreamWriter_t6E7DF7D524AA3C018A65F62EE80779873ED4D1E4* L_6 = V_0;
 		NullCheck(L_6);
-		VirtualActionInvoker0::Invoke(8, L_6);
+		VirtualActionInvoker0::Invoke(9, L_6);
 	}
 
 IL_0071:
@@ -6228,7 +6228,7 @@ IL_0363:
 		StreamWriter__ctor_m1E6CB00AA57A3E35968208F705E444511AD9B5DC(L_143, L_141, L_142, NULL);
 		StreamWriter_t6E7DF7D524AA3C018A65F62EE80779873ED4D1E4* L_144 = L_143;
 		NullCheck(L_144);
-		VirtualActionInvoker1< bool >::Invoke(21, L_144, (bool)1);
+		VirtualActionInvoker1< bool >::Invoke(25, L_144, (bool)1);
 		__this->___standardInput = L_144;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___standardInput), (void*)L_144);
 	}

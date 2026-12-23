@@ -51,3 +51,8 @@ app.*.map.json
 /android/unityLibrary/build/
 /android/unityLibrary/src/main/assets/bin/Data/data.unity3d
 /unity files/unityLibrary.zip
+
+# Release signing secrets
+key.properties
+*.jks
+*.keystore

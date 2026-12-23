@@ -1,4 +1,4 @@
-package com.example.rexar
+package com.rextech.rexar
 
 import com.learntoflutter.flutter_embed_unity_android.unity.FakeUnityPlayerActivity
 

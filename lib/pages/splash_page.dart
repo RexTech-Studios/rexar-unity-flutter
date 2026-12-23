@@ -21,7 +21,7 @@ class SplashPage extends StatefulWidget {
 class _SplashPageState extends State<SplashPage> with TickerProviderStateMixin {
   // Matches the artwork's cream wall (and the native Android splash) so
   // nothing flashes while the image decodes.
-  static const _background = Color(0xFFFBEFDD);
+  static const _background = Color(0xFFFBEADA);
 
   static const _hold = Duration(milliseconds: 3300);
 

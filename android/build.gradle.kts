@@ -20,6 +20,20 @@ subprojects {
     project.layout.buildDirectory.value(newSubprojectBuildDir)
 }
 subprojects {
+    if (project.name == "unityLibrary") {
+        // Unity regenerates proguard-unity.txt with -ignorewarnings, which AGP 9+ rejects
+        // in consumerProguardFiles. Strip it automatically so re-exports don't break builds.
+        afterEvaluate {
+            val proguardFile = project.file("proguard-unity.txt")
+            if (proguardFile.exists()) {
+                val lines = proguardFile.readLines()
+                val filtered = lines.filterNot { it.trim() == "-ignorewarnings" }
+                if (filtered.size != lines.size) {
+                    proguardFile.writeText(filtered.joinToString("\n") + "\n")
+                }
+            }
+        }
+    }
     project.evaluationDependsOn(":app")
 }
 

@@ -4,7 +4,7 @@
     <!-- AR is optional: the app still installs on phones without ARCore. -->
     <uses-feature android:name="android.hardware.camera.ar" android:required="false"/>
     <application
-        android:label="rexar"
+        android:label="Rexar"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

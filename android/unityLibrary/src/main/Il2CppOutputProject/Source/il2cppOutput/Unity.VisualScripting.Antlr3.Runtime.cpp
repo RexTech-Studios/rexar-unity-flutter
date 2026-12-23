@@ -8700,7 +8700,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseRecognizer_EmitErrorMessage_m26A76F8
 		L_0 = Console_get_Error_m0132A8360914E80AD6EEF7A353BC1C75A29AE4BF_inline(NULL);
 		String_t* L_1 = ___0_msg;
 		NullCheck(L_0);
-		VirtualActionInvoker1< String_t* >::Invoke(17, L_0, L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(20, L_0, L_1);
 		return;
 	}
 }
@@ -9544,7 +9544,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseRecognizer_TraceIn_mE3FAE977EB7787C6
 		String_t* L_9;
 		L_9 = String_Concat_m9EB826D3BC0EF2322AA8E55DF0D20EE41B1E5A36(L_8, NULL);
 		NullCheck(L_0);
-		VirtualActionInvoker1< String_t* >::Invoke(15, L_0, L_9);
+		VirtualActionInvoker1< String_t* >::Invoke(18, L_0, L_9);
 		RecognizerSharedState_t9D2FBFC05CB434CF1781D38CE444232CD5C52CF0* L_10 = __this->___state;
 		NullCheck(L_10);
 		int32_t L_11 = L_10->___backtracking;
@@ -9565,7 +9565,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseRecognizer_TraceIn_mE3FAE977EB7787C6
 		String_t* L_17;
 		L_17 = String_Concat_m81A40DADB89BCDB78DA8D63D6B723B0023A09A1A(_stringLiteralF7967E9CB45D48EA8EDD9AD59D1084C1E6A0FCC9, L_16, NULL);
 		NullCheck(L_12);
-		VirtualActionInvoker1< String_t* >::Invoke(15, L_12, L_17);
+		VirtualActionInvoker1< String_t* >::Invoke(18, L_12, L_17);
 	}
 
 IL_0061:
@@ -9574,7 +9574,7 @@ IL_0061:
 		TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3* L_18;
 		L_18 = Console_get_Out_m73E553D219D64916F2AA7CDC41568968CB055F1E_inline(NULL);
 		NullCheck(L_18);
-		VirtualActionInvoker0::Invoke(16, L_18);
+		VirtualActionInvoker0::Invoke(19, L_18);
 		return;
 	}
 }
@@ -9621,7 +9621,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseRecognizer_TraceOut_m1D0C438AEE66176
 		String_t* L_9;
 		L_9 = String_Concat_m9EB826D3BC0EF2322AA8E55DF0D20EE41B1E5A36(L_8, NULL);
 		NullCheck(L_0);
-		VirtualActionInvoker1< String_t* >::Invoke(15, L_0, L_9);
+		VirtualActionInvoker1< String_t* >::Invoke(18, L_0, L_9);
 		RecognizerSharedState_t9D2FBFC05CB434CF1781D38CE444232CD5C52CF0* L_10 = __this->___state;
 		NullCheck(L_10);
 		int32_t L_11 = L_10->___backtracking;
@@ -9642,7 +9642,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseRecognizer_TraceOut_m1D0C438AEE66176
 		String_t* L_17;
 		L_17 = String_Concat_m81A40DADB89BCDB78DA8D63D6B723B0023A09A1A(_stringLiteralF7967E9CB45D48EA8EDD9AD59D1084C1E6A0FCC9, L_16, NULL);
 		NullCheck(L_12);
-		VirtualActionInvoker1< String_t* >::Invoke(15, L_12, L_17);
+		VirtualActionInvoker1< String_t* >::Invoke(18, L_12, L_17);
 		RecognizerSharedState_t9D2FBFC05CB434CF1781D38CE444232CD5C52CF0* L_18 = __this->___state;
 		NullCheck(L_18);
 		bool L_19 = L_18->___failed;
@@ -9663,7 +9663,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseRecognizer_TraceOut_m1D0C438AEE66176
 		String_t* L_25;
 		L_25 = String_Concat_m81A40DADB89BCDB78DA8D63D6B723B0023A09A1A(_stringLiteralA5421735C67AC5A0AE793A21C6A026FDFEAD5209, L_24, NULL);
 		NullCheck(L_20);
-		VirtualActionInvoker1< String_t* >::Invoke(17, L_20, L_25);
+		VirtualActionInvoker1< String_t* >::Invoke(20, L_20, L_25);
 		goto IL_00b8;
 	}
 
@@ -9680,7 +9680,7 @@ IL_0094:
 		String_t* L_31;
 		L_31 = String_Concat_m81A40DADB89BCDB78DA8D63D6B723B0023A09A1A(_stringLiteral6450C40A859F0407D577A8488A0C52E3D45B3184, L_30, NULL);
 		NullCheck(L_26);
-		VirtualActionInvoker1< String_t* >::Invoke(17, L_26, L_31);
+		VirtualActionInvoker1< String_t* >::Invoke(20, L_26, L_31);
 	}
 
 IL_00b8:
@@ -9689,7 +9689,7 @@ IL_00b8:
 		TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3* L_32;
 		L_32 = Console_get_Out_m73E553D219D64916F2AA7CDC41568968CB055F1E_inline(NULL);
 		NullCheck(L_32);
-		VirtualActionInvoker0::Invoke(16, L_32);
+		VirtualActionInvoker0::Invoke(19, L_32);
 		return;
 	}
 }
@@ -17327,7 +17327,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TreePatternParser_ParseTree_mD
 		TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3* L_1;
 		L_1 = Console_get_Out_m73E553D219D64916F2AA7CDC41568968CB055F1E_inline(NULL);
 		NullCheck(L_1);
-		VirtualActionInvoker1< String_t* >::Invoke(17, L_1, _stringLiteral7981AB7CA4CE61A5C260B2DFF198A221D652BDCA);
+		VirtualActionInvoker1< String_t* >::Invoke(20, L_1, _stringLiteral7981AB7CA4CE61A5C260B2DFF198A221D652BDCA);
 		return NULL;
 	}
 
@@ -17436,7 +17436,7 @@ IL_006f:
 		TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3* L_21;
 		L_21 = Console_get_Out_m73E553D219D64916F2AA7CDC41568968CB055F1E_inline(NULL);
 		NullCheck(L_21);
-		VirtualActionInvoker1< String_t* >::Invoke(17, L_21, _stringLiteral64B32FB0CB81D0F0A391902C979F10FE23EAD37D);
+		VirtualActionInvoker1< String_t* >::Invoke(20, L_21, _stringLiteral64B32FB0CB81D0F0A391902C979F10FE23EAD37D);
 		return NULL;
 	}
 
@@ -21228,7 +21228,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CommonTreeNodeStream_ToString_m5B7A
 		TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3* L_0;
 		L_0 = Console_get_Out_m73E553D219D64916F2AA7CDC41568968CB055F1E_inline(NULL);
 		NullCheck(L_0);
-		VirtualActionInvoker1< String_t* >::Invoke(17, L_0, _stringLiteral2AD49508FEEE2ED6B87C00368D21B2C11D90DEDA);
+		VirtualActionInvoker1< String_t* >::Invoke(20, L_0, _stringLiteral2AD49508FEEE2ED6B87C00368D21B2C11D90DEDA);
 		RuntimeObject* L_1 = ___0_start;
 		if (!L_1)
 		{
@@ -21279,7 +21279,7 @@ IL_0026:
 		String_t* L_8;
 		L_8 = String_Concat_m9DF47FC6E1F8341012CA3FF02993D372AA7A96C9(_stringLiteral2BF61A442B8A05DF6D469AF91A031B3E389FDD0C, L_7, _stringLiteral758733BDBED83CBFF4F635AC26CA92AAE477F75D, NULL);
 		NullCheck(L_5);
-		VirtualActionInvoker1< String_t* >::Invoke(15, L_5, L_8);
+		VirtualActionInvoker1< String_t* >::Invoke(18, L_5, L_8);
 		goto IL_005f;
 	}
 
@@ -21290,7 +21290,7 @@ IL_0054:
 		L_9 = Console_get_Out_m73E553D219D64916F2AA7CDC41568968CB055F1E_inline(NULL);
 		RuntimeObject* L_10 = ___0_start;
 		NullCheck(L_9);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(18, L_9, L_10);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(21, L_9, L_10);
 	}
 
 IL_005f:
@@ -21310,7 +21310,7 @@ IL_005f:
 		RuntimeObject* L_14;
 		L_14 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(56, ((CommonTree_t3BD1CA810EEB23860077704FB2963AFE6B9C69B1*)CastclassClass((RuntimeObject*)L_13, CommonTree_t3BD1CA810EEB23860077704FB2963AFE6B9C69B1_il2cpp_TypeInfo_var)));
 		NullCheck(L_12);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(18, L_12, L_14);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(21, L_12, L_14);
 		goto IL_0089;
 	}
 
@@ -21321,7 +21321,7 @@ IL_007e:
 		L_15 = Console_get_Out_m73E553D219D64916F2AA7CDC41568968CB055F1E_inline(NULL);
 		RuntimeObject* L_16 = ___1_stop;
 		NullCheck(L_15);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(18, L_15, L_16);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(21, L_15, L_16);
 	}
 
 IL_0089:
@@ -22614,10 +22614,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stats_WriteReport_m26250024B8A4778F878E3
 		StreamWriter_t6E7DF7D524AA3C018A65F62EE80779873ED4D1E4* L_9 = V_2;
 		String_t* L_10 = ___1_data;
 		NullCheck(L_9);
-		VirtualActionInvoker1< String_t* >::Invoke(17, L_9, L_10);
+		VirtualActionInvoker1< String_t* >::Invoke(20, L_9, L_10);
 		StreamWriter_t6E7DF7D524AA3C018A65F62EE80779873ED4D1E4* L_11 = V_2;
 		NullCheck(L_11);
-		VirtualActionInvoker0::Invoke(8, L_11);
+		VirtualActionInvoker0::Invoke(9, L_11);
 		goto IL_0049;
 	}
 	catch(Il2CppExceptionWrapper& e)

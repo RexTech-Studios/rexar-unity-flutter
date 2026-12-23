@@ -14,7 +14,7 @@ dependencies {
 android {
     namespace "com.unity3d.player"
 	// ndkPath was removed by flutter_embed_unity exporter
-    ndkVersion "27.0.12077973"
+    ndkVersion "27.2.12479018"
     compileSdk 36
     buildToolsVersion = "34.0.0"
 
@@ -170,4 +170,4 @@ android.externalNativeBuild {
 }
 android.buildFeatures {
     prefab true
-}
+}
